@@ -1,0 +1,90 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="toggle-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <img src="img/logo.PNG" alt="logo" class="logo">
+
+        <div class="search-box">
+            <input type="text" class="search-bar" placeholder="Search">
+            <button class="search-btn">
+                <img src="img/search.PNG" alt="search">
+            </button>
+        </div>
+
+        <div class="user-options">
+            <img src="img/video.PNG" alt="upload" class="icon">
+            <img src="img/grid.PNG" alt="apps" class="icon">
+            <img src="img/bell.PNG" alt="notifications" class="icon">
+            <div class="user-dp">
+                <img src="img/de.webp" alt="user">
+            </div>
+        </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <div class="side-bar">
+        <a href="#" class="links active">
+            <img src="img/home.PNG" alt="">Home
+        </a>
+
+        <a href="explore.html" class="links">
+            <img src="img/explore.PNG" alt="">Explore
+        </a>
+
+        <hr class="separator">
+
+        <a href="#" class="links">
+            <img src="img/history.PNG" alt="">History
+        </a>
+
+        <a href="#" class="links">
+            <img src="img/your-video.PNG" alt="">Your Videos
+        </a>
+
+        <a href="#" class="links">
+            <img src="img/watch-later.PNG" alt="">Watch Later
+        </a>
+
+        <a href="#" class="links">
+            <img src="img/show-more.PNG" alt="">Show More
+        </a>
+    </div>
+
+    <!-- FILTERS -->
+    <div class="filters">
+        <button class="filter-options active">All</button>
+        <button class="filter-options">Web Development</button>
+        <button class="filter-options">HTML</button>
+        <button class="filter-options">Python</button>
+        <button class="filter-options">Entertainment</button>
+        <button class="filter-options">Marvel</button>
+        <button class="filter-options">Java</button>
+        <button class="filter-options">Artificial Intelligence</button>
+        <button class="filter-options">Machine Learning</button>
+        <button class="filter-options">Trending</button>
+    </div>
+
+    <!-- VIDEO CONTAINER -->
+    <div class="video-container"></div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
